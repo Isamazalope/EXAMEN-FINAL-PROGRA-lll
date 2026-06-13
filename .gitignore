@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Nativo
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# macOS
+.DS_Store
+
+# Variables de entorno
+.env*.local
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*

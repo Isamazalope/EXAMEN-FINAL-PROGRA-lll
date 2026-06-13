@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "StockNotify",
+    "slug": "stocknotify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F5F0E8",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stocknotify.app"
+    },
+    "android": {
+      "package": "com.stocknotify.app",
+      "permissions": [
+        "NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#6F4E37"
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
